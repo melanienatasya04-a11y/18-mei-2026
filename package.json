@@ -1,0 +1,32 @@
+{
+  "name": "my_web",
+  "version": "1.0.0",
+  "description": "ini adalah aplikasi web sederhana dibuat menggunakan nodejs oleh saya",
+  "keywords": [],
+  "homepage": "https://github.com/melanienatasya04-a11y/18-mei-2026#readme",
+  "bugs": {
+    "url": "https://github.com/melanienatasya04-a11y/18-mei-2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/melanienatasya04-a11y/18-mei-2026.git"
+  },
+  "license": "ISC",
+  "author": "Melani",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^0.45.2",
+    "postgres": "^3.4.9"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.10"
+  }
+}
